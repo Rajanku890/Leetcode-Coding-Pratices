@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0206-reverse-linked-list](https://github.com/Rajanku890/Leetcode-Coding-Pratices/tree/master/0206-reverse-linked-list) |
 | [0509-fibonacci-number](https://github.com/Rajanku890/Leetcode-Coding-Pratices/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
@@ -251,4 +252,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Rajanku890/Leetcode-Coding-Pratices/tree/master/0200-number-of-islands) |
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/Rajanku890/Leetcode-Coding-Pratices/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
